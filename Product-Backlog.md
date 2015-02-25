@@ -26,5 +26,5 @@ Product Backlog
 - SendPhotoReport
 - GetTeamMembers
 - GetTeamLocations
-- GetLocationsByMember
-- GetLocationsByPeriod
+- GetMemberLocations
+- GetPeriodLocations
