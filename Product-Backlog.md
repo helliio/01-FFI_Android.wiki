@@ -18,4 +18,13 @@ Product Backlog
 - Download map for offline use
 
 ####Server 
-- 
+- Register
+- Login
+- CheckLogin
+- SendLocationReport
+- SendTextReport
+- SendPhotoReport
+- GetTeamMembers
+- GetTeamLocations
+- GetLocationsByMember
+- GetLocationsByPeriod
